@@ -143,6 +143,9 @@ local lsp_servers = {
     },
   },
   ts_ls = { mason = 'typescript-language-server', runtime = 'node', config = {} },
+  -- Runs ShellCheck itself when `shellcheck` is on PATH (install it from the distro package);
+  -- without it you still get completion and hover, just no lint diagnostics.
+  bashls = { mason = 'bash-language-server', runtime = 'node', config = {} },
 }
 
 -- Mason packages that are not language servers configured here: formatters, linters, and
